@@ -28,7 +28,6 @@ body.addEventListener("touchstart", (event) => {
 })
 
 body.addEventListener("touchmove", (event) => {
-    console.log(event);
     event.preventDefault();
     [...event.changedTouches].forEach(touch => {
         //pega a posição do dedo na tela
